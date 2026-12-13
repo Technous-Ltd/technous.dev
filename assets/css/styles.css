@@ -662,13 +662,13 @@ nav.scrolled {
 
 /* Inline language options inside the mobile nav */
 .lang-options {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
   gap: 6px;
   width: 100%;
 }
 
 .lang-options button {
-  flex: 1;
   padding: 10px 0;
   border: 1.5px solid var(--line-strong);
   border-radius: var(--radius-sm);
